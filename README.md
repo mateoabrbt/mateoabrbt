@@ -1,45 +1,63 @@
 # 👋 Hi, I'm Matéo Abribat
 
-💻 **Mobile Developer specialized in React Native**  
-🎓 Final-year student at **EPITECH** (Expert in IT)  
-🌍 Based in Paris, France
-🚀 Passionate about creating **high-performance, user-friendly mobile apps** that make an impact.
+💻 **Mobile Developer specializing in React Native**  
+🏢 **Mobile Developer at Whaller**  
+🎓 EPITECH 2025 graduate — Expert in IT  
+🌍 Paris, France
+
+Building high-performance mobile applications and contributing every day to **French digital sovereignty**.
+
+---
+
+## 🏢 Current Role — Whaller
+
+**Mobile Developer · Whaller**
+
+Contributing to the development and evolution of a French sovereign collaborative platform, helping organizations communicate and collaborate through secure digital solutions.
+
+My work focuses on building reliable, high-performance mobile experiences while continuously improving the architecture and maintainability of the application.
+
+- 📱 Developing and maintaining a production React Native application.
+- 🏗️ Evolving mobile architecture and modernizing the technology stack.
+- ⚡ Improving performance, stability, and user experience.
+- 🔐 Contributing to secure communication and end-to-end encryption features.
+- 🇫🇷 Supporting French digital sovereignty through the development of sovereign digital solutions.
 
 ---
 
 ## 🚀 About Me
 
-- 📱 **3+ years of experience** in React Native, working on production apps used daily by hundreds of users.
-- 🛠 Developed **mobile & web apps from scratch** — from architecture to deployment on **App Store** & **Google Play**.
-- 🤝 Contributed to **open-source React Native libraries** used by the community.
-- 🔌 Skilled in **API integrations** (REST, Firebase, third-party services).
-- ⚡ Strong focus on **performance optimization** & scalable architectures.
-- 🌏 International experience: 1-year mobility at Keimyung University, South Korea.
+- 📱 **5+ years of experience** in mobile development, building applications used daily by thousands of users.
+- 🛠️ Experienced in developing mobile and web applications from architecture to production deployment.
+- 🤝 Contributor to open-source React Native libraries.
+- ⚡ Passionate about native experiences, performance optimization, and scalable architectures.
+- 🌏 International experience through a one-year academic exchange at Keimyung University, South Korea.
 
 ---
 
 ## 🛠 Tech Stack
 
 **Mobile & Frontend**
-- React Native / Expo  
-- React.js / Next.js  
-- TypeScript / JavaScript  
+- React Native · Expo
+- React · Next.js
+- TypeScript · JavaScript
+- Swift · Kotlin
 
-**Backend & Tools**
-- Node.js / NestJS  
-- Firebase / Supabase  
-- CI/CD (Fastlane, EAS, GitHub Actions)  
+**Backend & Infrastructure**
+- Node.js · NestJS
+- Firebase · Supabase
+- REST APIs · MQTT
+- CI/CD · Fastlane · GitHub Actions
 
-**Other**
-- Kotlin / Swift basics  
-- Git & GitHub  
-- REST APIs & modular architectures  
+**Engineering**
+- Git · GitHub
+- Monorepos · Yarn Workspaces
+- Modular architectures
+- Performance optimization
 
 ---
 
 ## 📫 Contact
 
-- 📧 mateoabribat@orange.fr  
+- 📧 [mateoabribat@orange.fr](mailto:mateoabribat@orange.fr)
 - 💼 [LinkedIn](https://www.linkedin.com/in/Mat%C3%A9oAbribat)
-
----
